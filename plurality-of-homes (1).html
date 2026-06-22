@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plurality of Homes — Matej Pancurák</title>
+  <meta name="description" content="Plurality of Homes — group exhibition curated by Matej Pancurák at Galéria Jula Bindera, Banská Štiavnica, 2026. Artists: Lena Jakubčáková, Zuzana Jakabová, Kvet Nguyen. Photography, video essay, archival work on home, migration, and identity." />
+  <meta property="og:title" content="Plurality of Homes — Matej Pancurák" />
+  <meta property="og:description" content="Plurality of Homes — group exhibition curated by Matej Pancurák at Galéria Jula Bindera, Banská Štiavnica, 2026. Artists: Lena Jakubčáková, Zuzana Jakabová, Kvet Nguyen. Photography, video essay, archival work on home, migration, and identity." />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://matejpancurak.com/plurality-of-homes.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "name": "Plurality of Homes",
+    "description": "Group exhibition examining home, migration, and identity through photography, video essay, and archival work.",
+    "startDate": "2026-06-08",
+    "endDate": "2026-07-24",
+    "location": { "@type": "Place", "name": "Galéria Jula Bindera", "address": { "@type": "PostalAddress", "addressLocality": "Banská Štiavnica", "addressCountry": "SK" } },
+    "organizer": { "@type": "Person", "name": "Matej Pancurák", "url": "https://matejpancurak.com" },
+    "performer": [
+      { "@type": "Person", "name": "Lena Jakubčáková" },
+      { "@type": "Person", "name": "Zuzana Jakabová" },
+      { "@type": "Person", "name": "Kvet Nguyen" }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --c-bg:      #F7F6F2;
+      --c-bg-alt:  #EEEAE2;
+      --c-ink:     #0D0D0D;
+      --c-body:    #1A1A1A;
+      --c-muted:   #5C5652;
+      --c-rule:    #C8C0B0;
+      --f-display: 'Lora', Georgia, serif;
+      --f-body:    'Inter', system-ui, sans-serif;
+      --f-mono:    'Space Mono', monospace;
+      --max-w:     1200px;
+      --col-pad:   clamp(1.25rem, 5vw, 3rem);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--c-bg); color: var(--c-body); font-family: var(--f-body); font-size: clamp(1rem, 1.05vw, 1.125rem); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+
+    .skip-link { position: absolute; top: -100%; left: 1rem; padding: 0.5rem 1rem; background: var(--c-ink); color: var(--c-bg); font-family: var(--f-body); font-size: 0.85rem; z-index: 9999; text-decoration: none; }
+    .skip-link:focus { top: 1rem; }
+    .wrap { max-width: var(--max-w); margin-inline: auto; padding-inline: var(--col-pad); }
+    hr.rule { border: none; border-top: 1px solid var(--c-rule); margin: 0; }
+
+    /* NAV */
+    .site-nav { position: sticky; top: 0; z-index: 100; background: var(--c-bg); border-bottom: 1px solid var(--c-rule); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding-block: 1rem; gap: 1rem; }
+    .nav-logo { font-family: var(--f-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: var(--c-ink); }
+    .nav-toggle { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 2.2rem; height: 2.2rem; background: none; border: none; cursor: pointer; padding: 0.25rem; flex-shrink: 0; }
+    .nav-toggle span { display: block; width: 100%; height: 1px; background: var(--c-ink); transition: transform 0.25s, opacity 0.2s; transform-origin: center; }
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+    .nav-links { list-style: none; display: flex; gap: clamp(1rem, 3vw, 2.5rem); }
+    .nav-links a { font-family: var(--f-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--c-muted); transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--c-ink); outline: 2px solid var(--c-ink); outline-offset: 3px; }
+    @media (max-width: 639px) {
+      .nav-toggle { display: flex; }
+      .nav-links { display: none; position: fixed; inset: 0; top: 57px; background: var(--c-bg); flex-direction: column; gap: 0; overflow-y: auto; border-top: 1px solid var(--c-rule); }
+      .nav-links.is-open { display: flex; }
+      .nav-links li { border-bottom: 1px solid var(--c-rule); }
+      .nav-links a { display: block; padding: 1.25rem var(--col-pad); font-size: 0.78rem; color: var(--c-ink); }
+      .nav-links a:hover { background: var(--c-bg-alt); outline: none; }
+    }
+
+    /* BACK BREADCRUMB */
+    .breadcrumb { padding-block: 1.25rem; }
+    .breadcrumb a { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: var(--c-muted); display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--c-ink); }
+    .breadcrumb a::before { content: "←"; font-family: sans-serif; }
+
+    /* PROJECT HERO */
+    .project-hero { width: 100%; aspect-ratio: 16/7; background: var(--c-bg-alt); position: relative; overflow: hidden; }
+    @media (max-width: 639px) { .project-hero { aspect-ratio: 4/3; } }
+    .project-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ph-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; }
+    .ph-placeholder svg { opacity: 0.15; }
+    .ph-placeholder span { font-family: var(--f-mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-muted); }
+
+    /* PROJECT HEADER */
+    .project-header { padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .project-header-inner { display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+    @media (min-width: 760px) { .project-header-inner { grid-template-columns: 3fr 2fr; align-items: start; gap: 4rem; } }
+    .project-cat { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 1rem; }
+    .project-name { font-family: var(--f-display); font-weight: 500; font-style: italic; font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.05; color: var(--c-ink); margin-bottom: 1.5rem; }
+    .project-lead { font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.7; color: var(--c-body); max-width: 52ch; }
+
+    /* PROJECT META SIDEBAR */
+    .project-meta { display: flex; flex-direction: column; gap: 1.5rem; padding-top: 0.25rem; }
+    .meta-block {}
+    .meta-label { font-family: var(--f-mono); font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 0.3rem; }
+    .meta-value { font-family: var(--f-display); font-size: 1.1rem; font-weight: 400; color: var(--c-ink); line-height: 1.3; }
+    .meta-value a { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ESSAY */
+    .essay-section { padding-block: clamp(2rem, 5vw, 4rem); background: var(--c-bg-alt); }
+    .essay-label { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 2rem; }
+    .essay-body { max-width: 66ch; }
+    .essay-body p { margin-bottom: 1.4rem; font-size: clamp(1rem, 1.05vw, 1.1rem); line-height: 1.75; }
+    .essay-body p:last-child { margin-bottom: 0; }
+
+    /* IMAGE GALLERY */
+    .gallery-section { padding-block: clamp(2rem, 5vw, 4rem); }
+    .gallery-label { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 1.5rem; }
+    .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    @media (min-width: 640px) { .gallery-grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .gallery-item { aspect-ratio: 4/3; background: var(--c-bg-alt); position: relative; overflow: hidden; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+    .gallery-item:hover img { transform: scale(1.03); }
+    .gallery-item-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .gallery-item-placeholder svg { opacity: 0.15; }
+    .gallery-caption { font-family: var(--f-mono); font-size: 0.58rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--c-muted); margin-top: 0.5rem; padding-inline: 0.25rem; }
+
+    /* YOU MAY ALSO LIKE */
+    .related-section { padding-block: clamp(2.5rem, 6vw, 5rem); background: var(--c-ink); }
+    .related-label { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(247,246,242,0.4); margin-bottom: 2rem; }
+    .related-grid { display: grid; grid-template-columns: 1fr; gap: 2px; }
+    @media (min-width: 640px) { .related-grid { grid-template-columns: 1fr 1fr; } }
+    .related-card { background: #1a1a1a; display: flex; flex-direction: column; text-decoration: none; color: var(--c-bg); transition: background 0.2s; overflow: hidden; }
+    .related-card:hover, .related-card:focus-visible { background: #2a2a2a; outline: none; }
+    .related-img { width: 100%; aspect-ratio: 3/2; background: #222; position: relative; overflow: hidden; flex-shrink: 0; }
+    .related-img img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; transition: opacity 0.2s; }
+    .related-card:hover .related-img img { opacity: 0.9; }
+    .related-img-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .related-img-placeholder svg { opacity: 0.12; }
+    .related-body { padding: clamp(1.25rem, 3vw, 2rem); display: flex; flex-direction: column; gap: 0.5rem; }
+    .related-cat { font-family: var(--f-mono); font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(247,246,242,0.4); }
+    .related-title { font-family: var(--f-display); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 400; font-style: italic; line-height: 1.2; }
+    .related-year { font-family: var(--f-mono); font-size: 0.58rem; color: rgba(247,246,242,0.35); margin-top: auto; padding-top: 0.5rem; }
+    .related-arrow { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--f-mono); font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,246,242,0.5); margin-top: 0.5rem; }
+
+    /* FOOTER */
+    .site-footer { background: var(--c-ink); border-top: 1px solid rgba(247,246,242,0.1); }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding-block: 1.25rem; font-family: var(--f-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(247,246,242,0.3); }
+    .footer-inner a { text-decoration: none; color: rgba(247,246,242,0.5); transition: color 0.2s; }
+    .footer-inner a:hover { color: var(--c-bg); }
+
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; } }
+  </style>
+
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="nav-logo">M. Pancurák</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="https://substack.com/@matejpancurak" target="_blank" rel="noopener">Writing</a></li>
+        <li><a href="index.html#open-calls">Open Calls</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- BREADCRUMB -->
+    <div class="wrap breadcrumb">
+      <a href="index.html#projects">All projects</a>
+    </div>
+
+    <!-- HERO IMAGE -->
+    <div class="project-hero" role="img" aria-label="Exhibition view — Plurality of Homes">
+      <!-- Replace with: <img src="images/plurality-of-homes-hero.jpg" alt="[Detailed description of the exhibition space, visible works, and atmosphere]" /> -->
+      <div class="ph-placeholder" aria-hidden="true">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span>Add hero exhibition photograph</span>
+        <span style="font-size:0.5rem;opacity:0.6;">Recommended: 2400 × 900px · JPEG · max 200 KB</span>
+      </div>
+    </div>
+
+    <!-- PROJECT HEADER -->
+    <section class="project-header">
+      <div class="wrap project-header-inner">
+        <div>
+          <p class="project-cat">Group Exhibition · 2026</p>
+          <h1 class="project-name">Plurality of Homes</h1>
+          <p class="project-lead">Three artists, three approaches to the same question: what does home mean when migration, memory, and digital life have made it plural? Photography, archival research, and video essay in 35 m² of intimate gallery space.</p>
+        </div>
+        <aside class="project-meta" aria-label="Project details">
+          
+              <div class="meta-block">
+                <p class="meta-label">Gallery</p>
+                <p class="meta-value">Galéria Jula Bindera</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Location</p>
+                <p class="meta-value">Banská Štiavnica, SK</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Year</p>
+                <p class="meta-value">2026</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Artists</p>
+                <p class="meta-value">Lena Jakubčáková<br>Zuzana Jakabová<br>Kvet Nguyen</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Media</p>
+                <p class="meta-value">Photography · Video essay · Archive</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Space</p>
+                <p class="meta-value">35 m²</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Curator</p>
+                <p class="meta-value">Matej Pancurák</p>
+              </div>
+        </aside>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- CURATORIAL ESSAY -->
+    <section class="essay-section" aria-labelledby="essay-heading">
+      <div class="wrap">
+        <p class="essay-label" id="essay-heading">Curatorial text</p>
+        <div class="essay-body">
+          <p>Home belongs among the most formative experiences of human existence. Yet despite its apparent self-evidence, it is not merely a physical place or a space designated for living. Home is a way of relating to the world.</p>
+          <p>What Heidegger describes as 'dwelling' does not simply mean occupying space, but above all a mode of human being on earth. Home thus emerges at the interface between person, place, memory, and the relationships one forms throughout life. In the present, however, traditional conceptions of home are undergoing radical transformation. A world characterised by migration, social mobility, hybrid forms of work, and global communication is reconsidering the idea of home as a single stable point.</p>
+          <p>Patočka describes human existence as a continuous movement between different horizons of the world. Home therefore cannot be understood as a definitive destination, but rather as a process of seeking orientation and rootedness. This movement takes on new forms today through what Marshall McLuhan termed the 'global village' — an environment in which distances lose their significance and identity is shaped simultaneously at local and global levels.</p>
+          <p>The exhibition Plurality of Homes examines these attributes through three authorial perspectives. In her selection from the series Baba z lesa, Lena Jakubčáková presents home as a space of existential persistence and everyday struggle. The chosen motifs of the protagonist's relationship with animals move beyond the documentary plane, opening the question of co-inhabitation — the animal as not merely part of an environment, but as an equal philosophical partner sharing a common world.</p>
+          <p>Zuzana Jakabová approaches the theme through return. In her photographs she follows an everyday life bound to family memory, landscape, and the rhythm of nature. Home here becomes a space of identity formed by memory, nostalgia, and an awareness of continuity between generations. Her precise, minimalist formal language records what appears and reveals itself in the latent movement of time, its rhythm, light, and the monotypy of shadow.</p>
+          <p>The video essay Hranice našej bolesti (2026) by Kvet Nguyen reflects the experience of a post-socialist generation growing up between multiple cultural frameworks. Through personal and archival narratives, it addresses migration, diaspora, and the formation of identity under the conditions of a globalised world. Home appears here as a mutable space situated between countries, languages, cultures, and experiences.</p>
+          <p>Plurality of Homes does not perceive home as a unified and unchanging concept. Instead, it presents it as a multilayered space shaped by movement, loss, return, care, and the continuous revaluation of identity. At a time when traditional social and cultural narratives are weakening and the life of the individual is increasingly defined by mobility, home becomes less a place and more a relationship — to oneself, to others, and to the world we inhabit.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- IMAGE GALLERY -->
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <p class="gallery-label" id="gallery-heading">Exhibition views</p>
+        <div class="gallery-grid" role="list">
+          
+        <figure class="gallery-item">
+          <!-- <img src="images/plurality-of-homes-01.jpg" alt="[Describe: subject, medium, context — Plurality of Homes, image 1]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/plurality-of-homes-02.jpg" alt="[Describe: subject, medium, context — Plurality of Homes, image 2]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/plurality-of-homes-03.jpg" alt="[Describe: subject, medium, context — Plurality of Homes, image 3]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/plurality-of-homes-04.jpg" alt="[Describe: subject, medium, context — Plurality of Homes, image 4]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/plurality-of-homes-05.jpg" alt="[Describe: subject, medium, context — Plurality of Homes, image 5]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/plurality-of-homes-06.jpg" alt="[Describe: subject, medium, context — Plurality of Homes, image 6]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        </div>
+        <p style="margin-top:1.5rem; font-family:var(--f-mono); font-size:0.58rem; color:var(--c-muted); letter-spacing:0.1em;">
+          IMAGES: Replace placeholders above with real exhibition photographs. Each needs a descriptive alt text for accessibility and SEO.
+        </p>
+      </div>
+    </section>
+
+    <!-- YOU MAY ALSO LIKE -->
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="wrap">
+        <p class="related-label" id="related-heading">You may also like</p>
+        <div class="related-grid" role="list">
+          
+        <a href="medium-naturalis-perceptionis.html" class="related-card" aria-label="View project: Medium naturalis perceptionis">
+          <div class="related-img">
+            <!-- <img src="images/medium-naturalis-perceptionis-01.jpg" alt="Medium naturalis perceptionis" /> -->
+            <div class="related-img-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="related-body">
+            <p class="related-cat">Group Exhibition</p>
+            <h3 class="related-title">Medium naturalis perceptionis</h3>
+            <p class="related-year">2026 — Pilsen / Brno</p>
+            <span class="related-arrow">View project →</span>
+          </div>
+        </a>
+        <a href="gap-of-transformation.html" class="related-card" aria-label="View project: The Gap of Transformation">
+          <div class="related-img">
+            <!-- <img src="images/gap-of-transformation-01.jpg" alt="The Gap of Transformation" /> -->
+            <div class="related-img-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="related-body">
+            <p class="related-cat">Research Exhibition</p>
+            <h3 class="related-title">The Gap of Transformation</h3>
+            <p class="related-year">2026–27 — Pardubice</p>
+            <span class="related-arrow">View project →</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Matej Pancurák</span>
+      <a href="index.html">matejpancurak.com</a>
+      <a href="mailto:tadeasmatejpancurak@gmail.com">tadeasmatejpancurak@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu   = document.querySelector('#nav-menu');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('is-open', !open);
+      document.body.style.overflow = !open ? 'hidden' : '';
+      toggle.setAttribute('aria-label', !open ? 'Close navigation menu' : 'Open navigation menu');
+    });
+    function closeNav() {
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','Open navigation menu');
+      menu.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  </script>
+
+</body>
+</html>

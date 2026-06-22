@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medium naturalis perceptionis — Matej Pancurák</title>
+  <meta name="description" content="Medium naturalis perceptionis — group exhibition curated by Matej Pancurák at Jednota Pilsner and Co.labs Brno, 2026. Artists: Eliška Hanuš, Hana Sommerová, Jakub Orel Tomáš, Pavel Kytner. One subject, four mediums, two venues." />
+  <meta property="og:title" content="Medium naturalis perceptionis — Matej Pancurák" />
+  <meta property="og:description" content="Medium naturalis perceptionis — group exhibition curated by Matej Pancurák at Jednota Pilsner and Co.labs Brno, 2026. Artists: Eliška Hanuš, Hana Sommerová, Jakub Orel Tomáš, Pavel Kytner. One subject, four mediums, two venues." />
+  <meta property="og:type" content="article" />
+  <link rel="canonical" href="https://matejpancurak.com/medium-naturalis-perceptionis.html" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ExhibitionEvent",
+    "name": "Medium naturalis perceptionis",
+    "description": "Group exhibition across two venues examining sensory experience of landscape through textile, drawing, painting, and video.",
+    "startDate": "2026",
+    "location": [
+      { "@type": "Place", "name": "Jednota Pilsner", "address": { "@type": "PostalAddress", "addressLocality": "Pilsen", "addressCountry": "CZ" } },
+      { "@type": "Place", "name": "Co.labs", "address": { "@type": "PostalAddress", "addressLocality": "Brno", "addressCountry": "CZ" } }
+    ],
+    "organizer": { "@type": "Person", "name": "Matej Pancurák", "url": "https://matejpancurak.com" },
+    "performer": [
+      { "@type": "Person", "name": "Eliška Hanuš" },
+      { "@type": "Person", "name": "Hana Sommerová" },
+      { "@type": "Person", "name": "Jakub Orel Tomáš" },
+      { "@type": "Person", "name": "Pavel Kytner" }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --c-bg:      #F7F6F2;
+      --c-bg-alt:  #EEEAE2;
+      --c-ink:     #0D0D0D;
+      --c-body:    #1A1A1A;
+      --c-muted:   #5C5652;
+      --c-rule:    #C8C0B0;
+      --f-display: 'Lora', Georgia, serif;
+      --f-body:    'Inter', system-ui, sans-serif;
+      --f-mono:    'Space Mono', monospace;
+      --max-w:     1200px;
+      --col-pad:   clamp(1.25rem, 5vw, 3rem);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--c-bg); color: var(--c-body); font-family: var(--f-body); font-size: clamp(1rem, 1.05vw, 1.125rem); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+
+    .skip-link { position: absolute; top: -100%; left: 1rem; padding: 0.5rem 1rem; background: var(--c-ink); color: var(--c-bg); font-family: var(--f-body); font-size: 0.85rem; z-index: 9999; text-decoration: none; }
+    .skip-link:focus { top: 1rem; }
+    .wrap { max-width: var(--max-w); margin-inline: auto; padding-inline: var(--col-pad); }
+    hr.rule { border: none; border-top: 1px solid var(--c-rule); margin: 0; }
+
+    /* NAV */
+    .site-nav { position: sticky; top: 0; z-index: 100; background: var(--c-bg); border-bottom: 1px solid var(--c-rule); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; padding-block: 1rem; gap: 1rem; }
+    .nav-logo { font-family: var(--f-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: var(--c-ink); }
+    .nav-toggle { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 2.2rem; height: 2.2rem; background: none; border: none; cursor: pointer; padding: 0.25rem; flex-shrink: 0; }
+    .nav-toggle span { display: block; width: 100%; height: 1px; background: var(--c-ink); transition: transform 0.25s, opacity 0.2s; transform-origin: center; }
+    .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+    .nav-links { list-style: none; display: flex; gap: clamp(1rem, 3vw, 2.5rem); }
+    .nav-links a { font-family: var(--f-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; color: var(--c-muted); transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--c-ink); outline: 2px solid var(--c-ink); outline-offset: 3px; }
+    @media (max-width: 639px) {
+      .nav-toggle { display: flex; }
+      .nav-links { display: none; position: fixed; inset: 0; top: 57px; background: var(--c-bg); flex-direction: column; gap: 0; overflow-y: auto; border-top: 1px solid var(--c-rule); }
+      .nav-links.is-open { display: flex; }
+      .nav-links li { border-bottom: 1px solid var(--c-rule); }
+      .nav-links a { display: block; padding: 1.25rem var(--col-pad); font-size: 0.78rem; color: var(--c-ink); }
+      .nav-links a:hover { background: var(--c-bg-alt); outline: none; }
+    }
+
+    /* BACK BREADCRUMB */
+    .breadcrumb { padding-block: 1.25rem; }
+    .breadcrumb a { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: var(--c-muted); display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+    .breadcrumb a:hover { color: var(--c-ink); }
+    .breadcrumb a::before { content: "←"; font-family: sans-serif; }
+
+    /* PROJECT HERO */
+    .project-hero { width: 100%; aspect-ratio: 16/7; background: var(--c-bg-alt); position: relative; overflow: hidden; }
+    @media (max-width: 639px) { .project-hero { aspect-ratio: 4/3; } }
+    .project-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ph-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; }
+    .ph-placeholder svg { opacity: 0.15; }
+    .ph-placeholder span { font-family: var(--f-mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-muted); }
+
+    /* PROJECT HEADER */
+    .project-header { padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .project-header-inner { display: grid; grid-template-columns: 1fr; gap: 2.5rem; }
+    @media (min-width: 760px) { .project-header-inner { grid-template-columns: 3fr 2fr; align-items: start; gap: 4rem; } }
+    .project-cat { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 1rem; }
+    .project-name { font-family: var(--f-display); font-weight: 500; font-style: italic; font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.05; color: var(--c-ink); margin-bottom: 1.5rem; }
+    .project-lead { font-size: clamp(1rem, 1.2vw, 1.15rem); line-height: 1.7; color: var(--c-body); max-width: 52ch; }
+
+    /* PROJECT META SIDEBAR */
+    .project-meta { display: flex; flex-direction: column; gap: 1.5rem; padding-top: 0.25rem; }
+    .meta-block {}
+    .meta-label { font-family: var(--f-mono); font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 0.3rem; }
+    .meta-value { font-family: var(--f-display); font-size: 1.1rem; font-weight: 400; color: var(--c-ink); line-height: 1.3; }
+    .meta-value a { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ESSAY */
+    .essay-section { padding-block: clamp(2rem, 5vw, 4rem); background: var(--c-bg-alt); }
+    .essay-label { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 2rem; }
+    .essay-body { max-width: 66ch; }
+    .essay-body p { margin-bottom: 1.4rem; font-size: clamp(1rem, 1.05vw, 1.1rem); line-height: 1.75; }
+    .essay-body p:last-child { margin-bottom: 0; }
+
+    /* IMAGE GALLERY */
+    .gallery-section { padding-block: clamp(2rem, 5vw, 4rem); }
+    .gallery-label { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--c-muted); margin-bottom: 1.5rem; }
+    .gallery-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    @media (min-width: 640px) { .gallery-grid { grid-template-columns: 1fr 1fr 1fr; } }
+    .gallery-item { aspect-ratio: 4/3; background: var(--c-bg-alt); position: relative; overflow: hidden; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
+    .gallery-item:hover img { transform: scale(1.03); }
+    .gallery-item-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .gallery-item-placeholder svg { opacity: 0.15; }
+    .gallery-caption { font-family: var(--f-mono); font-size: 0.58rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--c-muted); margin-top: 0.5rem; padding-inline: 0.25rem; }
+
+    /* YOU MAY ALSO LIKE */
+    .related-section { padding-block: clamp(2.5rem, 6vw, 5rem); background: var(--c-ink); }
+    .related-label { font-family: var(--f-mono); font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(247,246,242,0.4); margin-bottom: 2rem; }
+    .related-grid { display: grid; grid-template-columns: 1fr; gap: 2px; }
+    @media (min-width: 640px) { .related-grid { grid-template-columns: 1fr 1fr; } }
+    .related-card { background: #1a1a1a; display: flex; flex-direction: column; text-decoration: none; color: var(--c-bg); transition: background 0.2s; overflow: hidden; }
+    .related-card:hover, .related-card:focus-visible { background: #2a2a2a; outline: none; }
+    .related-img { width: 100%; aspect-ratio: 3/2; background: #222; position: relative; overflow: hidden; flex-shrink: 0; }
+    .related-img img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; transition: opacity 0.2s; }
+    .related-card:hover .related-img img { opacity: 0.9; }
+    .related-img-placeholder { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+    .related-img-placeholder svg { opacity: 0.12; }
+    .related-body { padding: clamp(1.25rem, 3vw, 2rem); display: flex; flex-direction: column; gap: 0.5rem; }
+    .related-cat { font-family: var(--f-mono); font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(247,246,242,0.4); }
+    .related-title { font-family: var(--f-display); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 400; font-style: italic; line-height: 1.2; }
+    .related-year { font-family: var(--f-mono); font-size: 0.58rem; color: rgba(247,246,242,0.35); margin-top: auto; padding-top: 0.5rem; }
+    .related-arrow { display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--f-mono); font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,246,242,0.5); margin-top: 0.5rem; }
+
+    /* FOOTER */
+    .site-footer { background: var(--c-ink); border-top: 1px solid rgba(247,246,242,0.1); }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding-block: 1.25rem; font-family: var(--f-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(247,246,242,0.3); }
+    .footer-inner a { text-decoration: none; color: rgba(247,246,242,0.5); transition: color 0.2s; }
+    .footer-inner a:hover { color: var(--c-bg); }
+
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; } }
+  </style>
+
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="nav-logo">M. Pancurák</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-menu" role="list">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="https://substack.com/@matejpancurak" target="_blank" rel="noopener">Writing</a></li>
+        <li><a href="index.html#open-calls">Open Calls</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- BREADCRUMB -->
+    <div class="wrap breadcrumb">
+      <a href="index.html#projects">All projects</a>
+    </div>
+
+    <!-- HERO IMAGE -->
+    <div class="project-hero" role="img" aria-label="Exhibition view — Medium naturalis perceptionis">
+      <!-- Replace with: <img src="images/medium-naturalis-perceptionis-hero.jpg" alt="[Detailed description of the exhibition space, visible works, and atmosphere]" /> -->
+      <div class="ph-placeholder" aria-hidden="true">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <span>Add hero exhibition photograph</span>
+        <span style="font-size:0.5rem;opacity:0.6;">Recommended: 2400 × 900px · JPEG · max 200 KB</span>
+      </div>
+    </div>
+
+    <!-- PROJECT HEADER -->
+    <section class="project-header">
+      <div class="wrap project-header-inner">
+        <div>
+          <p class="project-cat">Group Exhibition · Two venues · 2026</p>
+          <h1 class="project-name">Medium naturalis perceptionis</h1>
+          <p class="project-lead">One subject — the sensory experience of landscape — across four mediums and two venues simultaneously. Textile installation, drawing, painting, and moving image as distinct modes of noticing the same world.</p>
+        </div>
+        <aside class="project-meta" aria-label="Project details">
+          
+              <div class="meta-block">
+                <p class="meta-label">Venues</p>
+                <p class="meta-value">Jednota Pilsner<br>Co.labs, Brno</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Location</p>
+                <p class="meta-value">Pilsen / Brno, CZ</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Year</p>
+                <p class="meta-value">2026</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Artists</p>
+                <p class="meta-value">Eliška Hanuš<br>Hana Sommerová<br>Jakub Orel Tomáš<br>Pavel Kytner</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Media</p>
+                <p class="meta-value">Textile · Drawing · Painting · Video essay</p>
+              </div>
+              <div class="meta-block">
+                <p class="meta-label">Curator</p>
+                <p class="meta-value">Matej Pancurák</p>
+              </div>
+        </aside>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- CURATORIAL ESSAY -->
+    <section class="essay-section" aria-labelledby="essay-heading">
+      <div class="wrap">
+        <p class="essay-label" id="essay-heading">Curatorial text</p>
+        <div class="essay-body">
+          <p>The group exhibition Medium naturalis perceptionis presents a selection of works by Eliška Hanuš, Hana Sommerová, Jakub Orel Tomáš, and Pavel Kytner. The exhibition comprises four substantial bodies of work — textile installation, drawings and prints, paintings, and moving image — united by the artists' shared interest in the perception of space, time, and the rhythm of landscape in the context of both physical and spiritual experience.</p>
+          <p>The artists turn toward a new sensibility and toward an immaterial mode of perceiving reality. As the French phenomenologist Gaston Bachelard observed: 'Man dreams of space before he begins to inhabit it.' The works presented in the exhibition understand space not as backdrop but as an active, expanding medium that transforms through the rhythm of the viewer's movement, the perception of light, shadow, contrast, and the movement of the image itself.</p>
+          <p>Experiencing time in contact with nature has scientifically documented positive effects — it deepens the capacity for concentration and acts on the nervous system, calming it. This experience becomes the subject of inquiry that exceeds traditional aesthetic frameworks and enters the domain of neuroaesthetics.</p>
+          <p>The practice of the exhibiting artists stems from direct experience of landscape and movement through it. Nature becomes for them a philosophical partner — in the spirit of the eco-philosophy of Timothy Morton and Rosi Braidotti — where thinking through the artefact is not a return to a romanticising idea of naturalness, but a search for a new sensitivity, attentiveness, and modes of depicting what reveals itself.</p>
+          <p>Eliška Hanuš develops her visual language in a textile installation through her own textile technique. She works with repetitive structure, fragmentation, and rhythm as forms of notation or transcription of phenomena. The textile objects function as codes connecting archetypal memory with the rhythmic naturalness of nature.</p>
+          <p>Hana Sommerová composes her installation from paintings working with shades of yellow, which she develops into monochromatic surfaces. She proceeds from the experience of landscape and from details which she translates into an increasingly abstract register. Her images are records of experiences from nature, of time spent within it, and of the subtle transformations that occur across the landscape.</p>
+          <p>Jakub Orel Tomáš in his video essay examines movement through landscape as a form of encounter and experience. Subtle details of nature and gentle narrative turns he perceives as signs that lead toward slowing down and connection. The motif of a plastic bottle or other disruptive elements draws attention to the layering of the present — to the palimpsest of landscape.</p>
+          <p>Pavel Kytner in his selected works on paper reflects on trees as autonomous beings — figures, islands of silence in the midst of an urbanised world. He perceives them as philosophical solitaries standing outside the flow of information and continuous movement. His work carries a strong appeal to solitude as a form of presence — not as escape, but as a mode of rootedness.</p>
+          <p>The exhibition Medium naturalis perceptionis invites a slow gaze and a new mode of experience. It does not seek unambiguous answers, but creates space for contemplation, inner attunement, deceleration, and awakening. The question is not what we see, but how we look.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule" />
+
+    <!-- IMAGE GALLERY -->
+    <section class="gallery-section" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <p class="gallery-label" id="gallery-heading">Exhibition views — Jednota Pilsner &amp; Co.labs Brno</p>
+        <div class="gallery-grid" role="list">
+          
+        <figure class="gallery-item">
+          <!-- <img src="images/medium-naturalis-perceptionis-01.jpg" alt="[Describe: subject, medium, context — Medium naturalis perceptionis, image 1]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/medium-naturalis-perceptionis-02.jpg" alt="[Describe: subject, medium, context — Medium naturalis perceptionis, image 2]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/medium-naturalis-perceptionis-03.jpg" alt="[Describe: subject, medium, context — Medium naturalis perceptionis, image 3]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/medium-naturalis-perceptionis-04.jpg" alt="[Describe: subject, medium, context — Medium naturalis perceptionis, image 4]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/medium-naturalis-perceptionis-05.jpg" alt="[Describe: subject, medium, context — Medium naturalis perceptionis, image 5]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <!-- <img src="images/medium-naturalis-perceptionis-06.jpg" alt="[Describe: subject, medium, context — Medium naturalis perceptionis, image 6]" /> -->
+          <div class="gallery-item-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <figcaption class="gallery-caption">[Caption — artwork title, medium, year] — Replace alt text above with detailed description for screen readers and SEO</figcaption>
+        </figure>
+        </div>
+        <p style="margin-top:1.5rem; font-family:var(--f-mono); font-size:0.58rem; color:var(--c-muted); letter-spacing:0.1em;">
+          IMAGES: Replace placeholders above with real exhibition photographs. Each needs a descriptive alt text for accessibility and SEO.
+        </p>
+      </div>
+    </section>
+
+    <!-- YOU MAY ALSO LIKE -->
+    <section class="related-section" aria-labelledby="related-heading">
+      <div class="wrap">
+        <p class="related-label" id="related-heading">You may also like</p>
+        <div class="related-grid" role="list">
+          
+        <a href="plurality-of-homes.html" class="related-card" aria-label="View project: Plurality of Homes">
+          <div class="related-img">
+            <!-- <img src="images/plurality-of-homes-01.jpg" alt="Plurality of Homes" /> -->
+            <div class="related-img-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="related-body">
+            <p class="related-cat">Group Exhibition</p>
+            <h3 class="related-title">Plurality of Homes</h3>
+            <p class="related-year">2026 — Banská Štiavnica</p>
+            <span class="related-arrow">View project →</span>
+          </div>
+        </a>
+        <a href="gap-of-transformation.html" class="related-card" aria-label="View project: The Gap of Transformation">
+          <div class="related-img">
+            <!-- <img src="images/gap-of-transformation-01.jpg" alt="The Gap of Transformation" /> -->
+            <div class="related-img-placeholder" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="1" y="5" width="38" height="30" rx="1.5" stroke="#5C5652" stroke-width="1.5"/><circle cx="13" cy="16" r="4" stroke="#5C5652" stroke-width="1.5"/><path d="M1 28l10-9 7 7 7-10 9 12" stroke="#5C5652" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          </div>
+          <div class="related-body">
+            <p class="related-cat">Research Exhibition</p>
+            <h3 class="related-title">The Gap of Transformation</h3>
+            <p class="related-year">2026–27 — Pardubice</p>
+            <span class="related-arrow">View project →</span>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Matej Pancurák</span>
+      <a href="index.html">matejpancurak.com</a>
+      <a href="mailto:tadeasmatejpancurak@gmail.com">tadeasmatejpancurak@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu   = document.querySelector('#nav-menu');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('is-open', !open);
+      document.body.style.overflow = !open ? 'hidden' : '';
+      toggle.setAttribute('aria-label', !open ? 'Close navigation menu' : 'Open navigation menu');
+    });
+    function closeNav() {
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-label','Open navigation menu');
+      menu.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  </script>
+
+</body>
+</html>
